@@ -1,0 +1,29 @@
+{
+  "name": "ming-shi-wen-video-engine",
+  "version": "2.0.0",
+  "private": true,
+  "description": "明史闻 - 多剧集隔离式代码驱动明史 MG 视频生产引擎 (Remotion + TypeScript)",
+  "scripts": {
+    "studio": "remotion studio",
+    "typecheck": "tsc --noEmit",
+    "ep:list": "node scripts/episode-cli.mjs list",
+    "ep:new": "node scripts/episode-cli.mjs new",
+    "ep:sync": "node scripts/episode-cli.mjs sync",
+    "ep:tts": "node scripts/episode-cli.mjs tts",
+    "ep:render": "node scripts/episode-cli.mjs render"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.286",
+    "@remotion/transitions": "4.0.286",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.286"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
